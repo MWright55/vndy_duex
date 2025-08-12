@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "721948565707",
+    "firebase_url": "https://shoppr-dcf99.firebaseio.com",
+    "project_id": "shoppr-dcf99",
+    "storage_bucket": "shoppr-dcf99.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721948565707:android:683db874be23a2ff677b4e",
+        "android_client_info": {
+          "package_name": "betatest.vndy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721948565707-lid3po6sdalq7tg9ad88c8anfdfiq7g9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkgRwqxKR40giohngjnKPlG43a9O2LtFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721948565707-lid3po6sdalq7tg9ad88c8anfdfiq7g9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "721948565707-1pn47rnph9ge8dfb1jlt71dcuidsi3kq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "betatest.vndy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
